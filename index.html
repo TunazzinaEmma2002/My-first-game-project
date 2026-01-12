@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Dome - Shadow Clone</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div id="game-container">
+        <div id="room" class="real-world">
+            <div id="player-character" class="character-idle"></div>
+            
+            <div id="key-item" onclick="collectKey()"></div>
+            <div id="door" onclick="tryDoor()"></div>
+        </div>
+
+        <div id="ui-panel">
+            <button class="switch-btn" onclick="switchWorld()">Switch World</button>
+            <div id="inventory-box">
+                <span>Inventory: </span>
+                <div id="inv-slot">Empty</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="javascript/script.js"></script>
+</body>
+</html>
